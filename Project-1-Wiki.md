@@ -12,13 +12,16 @@ file:///D:/DocAddressBook/com/company/Menu.html
 ![](https://github.com/TBrodrick/Brodrick_AddressBook2/blob/master/SE%20Project1/Project%201%20UML.png)
 
 ## Working Screenshots
-https://github.com/TBrodrick/Brodrick_AddressBook2/blob/master/SE%20Project1/Screenshot%20(37).png
-https://github.com/TBrodrick/Brodrick_AddressBook2/blob/master/SE%20Project1/Screenshot%20(38).png
-https://github.com/TBrodrick/Brodrick_AddressBook2/blob/master/SE%20Project1/Screenshot%20(39).png
-https://github.com/TBrodrick/Brodrick_AddressBook2/blob/master/SE%20Project1/Screenshot%20(40).png
-https://github.com/TBrodrick/Brodrick_AddressBook2/blob/master/SE%20Project1/Screenshot%20(41).png
-https://github.com/TBrodrick/Brodrick_AddressBook2/blob/master/SE%20Project1/Screenshot%20(42).png
-https://github.com/TBrodrick/Brodrick_AddressBook2/blob/master/SE%20Project1/Screenshot%20(43).png
+![](https://github.com/TBrodrick/Brodrick_AddressBook2/blob/master/SE%20Project1/Screenshot%20(37).png)
+![](https://github.com/TBrodrick/Brodrick_AddressBook2/blob/master/SE%20Project1/Screenshot%20(38).png)
+![](https://github.com/TBrodrick/Brodrick_AddressBook2/blob/master/SE%20Project1/Screenshot%20(39).png)
+![](https://github.com/TBrodrick/Brodrick_AddressBook2/blob/master/SE%20Project1/Screenshot%20(40).png)
+![](https://github.com/TBrodrick/Brodrick_AddressBook2/blob/master/SE%20Project1/Screenshot%20(41).png)
+![](https://github.com/TBrodrick/Brodrick_AddressBook2/blob/master/SE%20Project1/Screenshot%20(42).png)
+![](https://github.com/TBrodrick/Brodrick_AddressBook2/blob/master/SE%20Project1/Screenshot%20(43).png)
+
+## Commits
+![](https://github.com/TBrodrick/Brodrick_AddressBook2/blob/master/SE%20Project1/Screenshot%20(45).png)
 
 ## YouTube Link
 Note: I do talk in the video, but I have a bad mic and roomates, turn sound on at your own risk.
