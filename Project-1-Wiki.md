@@ -19,3 +19,7 @@ https://github.com/TBrodrick/Brodrick_AddressBook2/blob/master/SE%20Project1/Scr
 https://github.com/TBrodrick/Brodrick_AddressBook2/blob/master/SE%20Project1/Screenshot%20(41).png
 https://github.com/TBrodrick/Brodrick_AddressBook2/blob/master/SE%20Project1/Screenshot%20(42).png
 https://github.com/TBrodrick/Brodrick_AddressBook2/blob/master/SE%20Project1/Screenshot%20(43).png
+
+## YouTube Link
+Note: I do talk in the video, but I have a bad mic and roomates, turn sound on at your own risk.
+https://youtu.be/2smDT76d-sE
